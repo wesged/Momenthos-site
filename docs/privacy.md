@@ -31,6 +31,8 @@ Momenthos only moves your information off your device when you ask it to.
 
 **Backups.** When you export a backup, the app creates a JSON file that is **not encrypted**. It can include your reflections if you choose. You decide where to save or send that file.
 
+**Support copy.** If your library can't open, the app offers to make a copy of the library file so you can send it to support. Nothing is sent unless you choose to share it, and you decide how (for example by email). The file contains your moments and reflections. I use it only to help with your problem and delete it afterwards.
+
 Removing someone from a shared shelf (or from its folder) stops future changes from reaching them. It cannot remove copies they already have.
 
 ## Device features
