@@ -2,7 +2,7 @@
 
 **Effective date:** November 27, 2026
 
-Momenthos is made by Wesley Geddes ("I", "me"). This policy explains what happens to the information you put into the Momenthos app for iPhone and iPad.
+Momenthos is published by Geddes Solutions, LLC, and made by Wesley Geddes ("I", "me"). This policy explains what happens to the information you put into the Momenthos app for iPhone and iPad.
 
 ## Summary
 
