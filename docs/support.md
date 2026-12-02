@@ -1,6 +1,6 @@
 # Support
 
-Need help with Momenthos, found a bug, or have an idea? Email [wesley.momenthos@gmail.com](mailto:wesley.momenthos@gmail.com).
+Need help with Momenthos, found a bug, or have an idea? Email [support@geddessolutions.com](mailto:support@geddessolutions.com).
 
 It helps if you include:
 

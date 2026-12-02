@@ -57,4 +57,4 @@ If this policy changes, I'll update it here and change the effective date at the
 
 ## Contact
 
-Questions about this policy: [wesley.momenthos@gmail.com](mailto:wesley.momenthos@gmail.com)
+Questions about this policy: [support@geddessolutions.com](mailto:support@geddessolutions.com)
