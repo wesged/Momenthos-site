@@ -63,7 +63,7 @@ export default defineConfig({
     search: { provider: 'local' },
     footer: {
       message: '<a href="/Momenthos-site/privacy">Privacy Policy</a> · <a href="/Momenthos-site/support">Support</a>',
-      copyright: '© 2026 Wesley Geddes',
+      copyright: '© 2026 Geddes Solutions, LLC',
     },
   },
 })

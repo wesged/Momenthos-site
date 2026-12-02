@@ -2,7 +2,7 @@
 
 **Effective date:** November 27, 2026
 
-Momenthos is made by Wesley Geddes ("I", "me"). This policy explains what happens to the information you put into the Momenthos app for iPhone and iPad.
+Momenthos is published by Geddes Solutions, LLC, and made by Wesley Geddes ("I", "me"). This policy explains what happens to the information you put into the Momenthos app for iPhone and iPad.
 
 ## Summary
 
@@ -31,6 +31,8 @@ Momenthos only moves your information off your device when you ask it to.
 
 **Backups.** When you export a backup, the app creates a JSON file that is **not encrypted**. It can include your reflections if you choose. You decide where to save or send that file.
 
+**Support copy.** If your library can't open, the app offers to make a copy of the library file so you can send it to support. Nothing is sent unless you choose to share it, and you decide how (for example by email). The file contains your moments and reflections. I use it only to help with your problem.
+
 Removing someone from a shared shelf (or from its folder) stops future changes from reaching them. It cannot remove copies they already have.
 
 ## Device features
@@ -55,4 +57,4 @@ If this policy changes, I'll update it here and change the effective date at the
 
 ## Contact
 
-Questions about this policy: [wesley.momenthos@gmail.com](mailto:wesley.momenthos@gmail.com)
+Questions about this policy: [support@geddessolutions.com](mailto:support@geddessolutions.com)
