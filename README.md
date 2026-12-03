@@ -1,22 +1,11 @@
-# Momenthos site
+# Momenthos site (moved)
 
-Support, privacy policy and user guide for the Momenthos iOS app. Built with [VitePress](https://vitepress.dev) and deployed to GitHub Pages.
+The Momenthos guide, support page and privacy policy now live on the Geddes Solutions site, in the `wesged/geddes-solutions-site` repo:
 
-## Local development
+- Overview: https://geddessolutions.com/momenthos/
+- Privacy Policy: https://geddessolutions.com/momenthos/privacy
+- Support: https://geddessolutions.com/momenthos/support
 
-```sh
-npm install
-npm run dev
-```
+This repo now only serves redirects, so the old URLs at `https://wesged.github.io/Momenthos-site/` (which App Store Connect still points to) keep working. Each old page in `site/` sends visitors to the same page on the new site, and `site/404.html` catches any other path. Pushing to `main` deploys `site/` to GitHub Pages.
 
-## Deploy
-
-Pushing to `main` runs `.github/workflows/deploy.yml`. One-time setup: in the repo on GitHub, go to **Settings → Pages** and set **Source** to **GitHub Actions**.
-
-The site is served at `https://wesged.github.io/Momenthos-site/`. If the repo name changes, update `base` in `docs/.vitepress/config.mts` and the links in its footer.
-
-## App Store Connect URLs
-
-- Privacy Policy URL: `https://wesged.github.io/Momenthos-site/privacy`
-- Support URL: `https://wesged.github.io/Momenthos-site/support`
-- Marketing URL (optional): `https://wesged.github.io/Momenthos-site/`
+Once a Momenthos release has updated its App Store Connect URLs to geddessolutions.com, this repo can be archived. Keep it until then.
